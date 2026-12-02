@@ -1,5 +1,7 @@
 # Defus · דפוס
 
+**Read it online: <https://openseforim.org/defus/>**
+
 Cite as: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24458153.svg)](https://doi.org/10.5281/zenodo.24458153) (Zenodo; this DOI always points to the newest release)
 
 A prototype portal for discovering open scans of printed Hebrew books and Judaica,
