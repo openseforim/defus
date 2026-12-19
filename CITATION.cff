@@ -9,10 +9,18 @@ abstract: "Open scans of printed Hebrew books and Judaica, 1469–1920, gathered
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/defus/"
 repository-code: "https://github.com/openseforim/defus"
+languages:
+  - eng
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Hebrew printing"
+  - "Hebrew books"
+  - "incunabula"
+  - "digitized books"
+  - "library catalogues"
+  - "bibliography"
 doi: "10.5281/zenodo.24458153"
